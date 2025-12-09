@@ -19,7 +19,7 @@ In this challenge-based hackathon, we will work together on creating a custom  A
 - For the GitHub connector you will need a GitHub account. If you don't have one, you can create a free account at [GitHub Signup](https://github.com/join)
 
     >**NOTE**: 
-    The Microsoft Copilot Studio environment is not valid for the exercise, the Personal Developer Power Platfrom environment does not let you add some of the connectors of the cohack due to DLP policies.
+    The Internal Microsoft Copilot Studio environment is not valid for the exercise, the Personal Developer Power Platfrom environment does not let you add some of the connectors of the cohack due to DLP policies.
     If you need a personal environment for other scenarios go to [link](https://microsoft.sharepoint.com/sites/Microsoft365Builders/SitePages/Copilot-Studio-Agents-SS.aspx#building-agents-in-personal-developer-environment-(self-service))
  
 
